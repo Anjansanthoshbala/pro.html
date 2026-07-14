@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Contact</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#edf0f3;
+}
+
+.contact{
+    width:100%;
+    min-height:100vh;
+    background:#edf0f3;
+    position:relative;
+    overflow:hidden;
+    text-align:center;
+}
+
+/* Heading */
+
+.heading{
+    width:850px;
+    margin:auto;
+    padding-top:30px;
+}
+
+.heading h1{
+    font-size:70px;
+    font-weight:700;
+    color:#1a1a1a;
+    line-height:90px;
+}
+
+.heading p{
+    margin-top:25px;
+    color:#777;
+    font-size:22px;
+    line-height:38px;
+}
+
+/* Button */
+
+.btn{
+    display:inline-block;
+    margin-top:40px;
+    padding:18px 45px;
+    border:2px solid #222;
+    color:#111;
+    text-decoration:none;
+    font-weight:bold;
+    letter-spacing:4px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#111;
+    color:#fff;
+}
+
+/* Contact */
+
+.contact-info{
+    margin-top:90px;
+}
+
+.contact-info h3{
+    font-size:20px;
+    letter-spacing:3px;
+    margin-bottom:25px;
+}
+
+.contact-info h2{
+    font-size:72px;
+    color:#111;
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    font-size:26px;
+    color:#777;
+}
+
+/* Floating Image */
+
+.food{
+    position:absolute;
+    right:-130px;
+    top:330px;
+}
+
+.food img{
+    width:650px;
+    filter:drop-shadow(0 18px 25px rgba(0,0,0,.18));
+}
+
+/* Bottom Section */
+
+.bottom{
+    position:absolute;
+    left:0;
+    bottom:40px;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:120px;
+}
+
+.map iframe{
+    width:420px;
+    height:220px;
+    border:0;
+    border-radius:8px;
+}
+
+.message{
+    text-align:left;
+}
+
+.message h2{
+    font-size:58px;
+    margin-bottom:20px;
+    color:#111;
+}
+
+.message p{
+    font-size:22px;
+    color:#777;
+    line-height:35px;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="contact">
+
+<div class="heading">
+
+<h1>
+3 E 19th St, 123 Fifth Avenue,<br>
+NY 10160, New York, USA
+</h1>
+
+<p>
+Neque elit, rutrum in laoreet nec eget scelerisque volutpat sit.
+Bibendum tincidunt a scelerisque consectetur ultrices elementum pulvinar non.
+</p>
+
+<a href="#" class="btn">BOOK A TABLE NOW</a>
+
+</div>
+
+<div class="contact-info">
+
+<h3>Telephone Reservations</h3>
+
+<h2>12 34 56 7890</h2>
+
+<p>info@example.com</p>
+
+</div>
+
+<div class="food">
+<img src="https://websitedemos.net/deli-restaurant-02/wp-content/uploads/sites/637/2020/07/cake-image-overlay.png" alt="Food">
+</div>
+
+<div class="bottom">
+
+<div class="map">
+<iframe
+src="https://www.google.com/maps?q=3%20E%2019th%20St,%20New%20York&output=embed">
+</iframe>
+</div>
+
+<div class="message">
+<h2>Send Us a Message</h2>
+<p>
+Massa praesent sit suspendisse ac volutpat amet.
+Commodo elit at non neque ullamcorper.
+</p>
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
